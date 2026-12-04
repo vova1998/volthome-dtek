@@ -51,7 +51,7 @@ jobs:
       - name: Попередній результат
         run: |
           mkdir -p w/out
-          for f in status.json streets_krem.json streets_kem.json streets_dnem.json streets_oem.json; do
+          for f in status.json streets_krem.json streets_kem.json streets_dnem.json streets_oem.json sched_krem.json sched_kem.json sched_dnem.json sched_oem.json; do
             curl -sfL "https://raw.githubusercontent.com/${{ github.repository }}/dtek-data/$f" -o "w/out/$f" || rm -f "w/out/$f"
           done
       - name: Перевірка адрес
