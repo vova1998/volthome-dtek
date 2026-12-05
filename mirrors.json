@@ -1,0 +1,8 @@
+{
+ "checked": 1796507065.8093042,
+ "mirrors": [
+  "https://raw.githubusercontent.com/uapowerguardkit/outage-data-ua/main/data/%s.json",
+  "https://raw.githubusercontent.com/osinniy/outage-data-ua-clean/main/data/%s.json",
+  "https://raw.githubusercontent.com/AlexSoft132/outage-data/main/data/%s.json"
+ ]
+}

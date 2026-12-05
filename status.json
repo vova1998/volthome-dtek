@@ -1,0 +1,28 @@
+{
+ "updated": 1796508506.7029128,
+ "sites": {
+  "robota": {
+   "checked": 1796508497.582535,
+   "event": null,
+   "error": null,
+   "group": "20.1",
+   "groups": [
+    "20.1"
+   ]
+  },
+  "home": {
+   "checked": 1796508502.0543373,
+   "event": {
+    "kind": "emergency",
+    "text": "Аварійні ремонтні роботи",
+    "start": 1796502120.0,
+    "end": 1796516520.0
+   },
+   "error": null,
+   "group": "5.2",
+   "groups": [
+    "5.2"
+   ]
+  }
+ }
+}
