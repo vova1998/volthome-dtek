@@ -1,0 +1,23 @@
+{
+ "updated": 1798294567.1762867,
+ "sites": {
+  "robota": {
+   "checked": 1798294559.7689705,
+   "event": null,
+   "error": null,
+   "group": "21.1",
+   "groups": [
+    "21.1"
+   ]
+  },
+  "home": {
+   "checked": 1798294563.3873973,
+   "event": null,
+   "error": null,
+   "group": "5.2",
+   "groups": [
+    "5.2"
+   ]
+  }
+ }
+}
